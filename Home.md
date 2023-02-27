@@ -93,11 +93,11 @@ those page layouts including also one of the other tags inside the page itself.
   </HEAD>
 
   <BODY>
-
   ...
   {% disqus_script_ui %}
   {% disqus_script_counter %}
   </BODY>
+</HTML>
 ```
 
 The **disqus_ui** tag renders the Disqus comment area, and usually takes place at the end of the post,
