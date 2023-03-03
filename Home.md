@@ -37,9 +37,9 @@ $ bundle install
 
 ## Configuration
 
-The configurations in the `_config.yml` file are very minimal and go under the *jekyll_disqus* key:
+The configurations in the `_config.yml` file are very minimal and go under the *jekyll-disqus* key:
 ```yaml
-jekyll_disqus:
+jekyll-disqus:
   shortname:
   id_prefix: 
   post_selector: 'include.post'
