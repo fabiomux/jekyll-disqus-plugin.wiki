@@ -43,6 +43,12 @@ jekyll-disqus:
   shortname:
   id_prefix: 
   post_selector: 'include.post'
+  ui:
+    layouts:
+    - 'post'
+  counter:
+    layouts:
+    - 'all'
 ```
 
 *shortname*
@@ -58,6 +64,36 @@ jekyll-disqus:
   extract the info to create the ID used by the counter tag. By default, it is *include.post*, as it
   is supposed to recall the preview template generator using the *post* variable but in case the
   content is assigned with a different variable it can be changed here.
+
+*ui.layouts*/*counter.layouts*
+: This is a list of layouts where the two couple of tags are allowed.
+
+### Enable and disable
+
+Usually the Disqus comment box is shown in full rendered posts that use the *post* layout, while the
+Disqus counter might appear both in the mentioned pages but also in a paginated page layout, that's why
+the *all* keyword is the better choice.
+
+To include the comment box script on a content that makes use of a different layout, let's say *download*,
+it must be included in the list:
+```yaml
+ui:
+  layouts:
+  - 'posts'
+  - 'download'
+```
+
+To completely exclude specific pages, posts or pages, we can place the *no_disqus* field set to *true* on
+its front matter.
+```yaml
+---
+title: ...
+...
+no_disqus: true
+---
+```
+
+### Custom Disqus ID
 
 As told before this plugin will try to generate automatically the ID used to connect the post with
 a particular thread using the publishing date, but in those situations where the date is not available,
@@ -116,12 +152,12 @@ The page containing the counter(s) must also include the *disqus_script_counter*
 
 In the table below a summary.
 
-|            Tag              |                      Description                    |  Scope   |
+|            Tag              |                      Description                    | Template |
 |:---------------------------:|-----------------------------------------------------|:--------:|
 | {% disqus_counter %}        |The count of comments under a certain post           |   Post   |
-| {% disqus_script_counter %} |The required Javascript that renders the counter     |   Page   |
+| {% disqus_script_counter %} |The required Javascript that renders the counter     |  Default |
 | {% disqus_ui %}             |The comment box                                      |   Post   |
-| {% disqus_script_ui %}      |The required Javascript that renders the comment box |   Page   |
+| {% disqus_script_ui %}      |The required Javascript that renders the comment box |  Default |
 
 
 ## Resources
