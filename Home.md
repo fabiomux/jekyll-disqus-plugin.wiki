@@ -26,7 +26,7 @@ group inside the *Gemfile* file:
 ```ruby
 group :jekyll_plugins do
   ...
-  gem 'jekyll-disqus'
+  gem 'jekyll-disqus-plugin'
 end
 ```
 
