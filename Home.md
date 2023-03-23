@@ -21,6 +21,10 @@ achieve the same result: a Liquid script isn't powerful enough to ensure the ID 
 
 ## Installation
 
+There are two equivalent methods using *Bundler*.
+
+### Two steps
+
 Just like other Jekyll plugins, it can be installed by including the gem name in the `:jekyll_plugins` 
 group inside the *Gemfile* file:
 ```ruby
@@ -30,9 +34,15 @@ group :jekyll_plugins do
 end
 ```
 
-Then use `bundler` from the terminal to download it and *bundle* to the project:
+Then with `bundler` from the terminal to download it and *bundle* to the project:
 ```shell
 $ bundle install
+```
+### One step
+
+Otherwise in one step just typing:
+```shell
+$ bundle add jekyll-disqus-plugin --group "jekyll_plugins"
 ```
 
 ## Configuration
