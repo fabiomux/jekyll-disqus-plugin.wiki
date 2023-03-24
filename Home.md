@@ -34,13 +34,14 @@ group :jekyll_plugins do
 end
 ```
 
-Then with `bundler` from the terminal to download it and *bundle* to the project:
+Then with `bundler` from the terminal download it and *bundle* to the project:
 ```shell
 $ bundle install
 ```
+
 ### One step
 
-Otherwise in one step just typing:
+Otherwise in one step just type:
 ```shell
 $ bundle add jekyll-disqus-plugin --group "jekyll_plugins"
 ```
